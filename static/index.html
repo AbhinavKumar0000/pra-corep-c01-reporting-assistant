@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRA COREP C 01.00 Reporting Assistant</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>PRA COREP C 01.00 Reporting Assistant</h1>
+            <p class="subtitle">LLM-assisted prototype for traceable Own Funds (CET1 / AT1 / Tier 2) reporting</p>
+        </header>
+
+        <section class="input-section">
+            <div class="form-group">
+                <label for="question">Regulatory Question</label>
+                <input type="text" id="question" placeholder="e.g., How do I report fully paid up capital instruments?"
+                    value="How do I report common equity items?">
+            </div>
+            <div class="form-group">
+                <label for="scenario">Scenario / Context</label>
+                <textarea id="scenario" rows="4"
+                    placeholder="Describe the specific situation, instruments, or amounts..."></textarea>
+            </div>
+            <button id="analyze-btn">Analyze Scenario</button>
+        </section>
+
+        <section id="results-section" class="results-section hidden">
+            <div class="split-view">
+                <div class="panel left-panel">
+                    <div class="panel-header"
+                        style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border-color); margin-bottom: 20px; padding-bottom: 16px;">
+                        <h2 style="border: none; margin: 0; padding: 0;">COREP Output Template</h2>
+                        <button id="download-btn" class="secondary-btn"
+                            style="padding: 8px 16px; font-size: 13px;">Download Excel</button>
+                    </div>
+                    <div id="corep-table-container">
+                        <!-- Table will be injected here -->
+                    </div>
+                    <div id="warnings-container"></div>
+                </div>
+                <div class="panel right-panel">
+                    <h2>Audit Log & JSON Trace</h2>
+                    <pre id="audit-log"></pre>
+                </div>
+            </div>
+        </section>
+
+        <div id="loading-indicator" class="hidden">
+            <div class="spinner"></div>
+            <p>Retrieving rules and generating report...</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

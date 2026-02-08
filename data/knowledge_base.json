@@ -1,0 +1,489 @@
+[
+  {
+    "rule_id": "CET1_DEF_001",
+    "concept": "Definition of Common Equity Tier 1 Capital",
+    "rule_type": "definition",
+    "capital_tier": "CET1",
+    "corep_row": "r010",
+    "legal_reference": {
+      "regulation": "CRR",
+      "article": "Article 50",
+      "paragraph": null
+    },
+    "corep_instruction_reference": {
+      "template": "C 01.00",
+      "instruction_row": "Row 0020"
+    },
+    "calculation_impact": "addition",
+    "rule_text": "Common Equity Tier 1 capital shall consist of the sum of the items listed in Article 50 CRR.",
+    "conditions_or_notes": "Top-level aggregation row for CET1.",
+    "uncertainty_flag": {
+      "level": "none"
+    }
+  },
+  {
+    "rule_id": "CET1_ELIG_001",
+    "concept": "Fully Paid Up Capital Instruments",
+    "rule_type": "eligibility",
+    "capital_tier": "CET1",
+    "corep_row": "r010",
+    "legal_reference": {
+      "regulation": "CRR",
+      "article": "Article 26",
+      "paragraph": "1(a)"
+    },
+    "corep_instruction_reference": {
+      "template": "C 01.00",
+      "instruction_row": "Row 0040"
+    },
+    "calculation_impact": "addition",
+    "rule_text": "Capital instruments shall be included if fully paid up. Instruments of mutuals, cooperative societies or similar institutions (Arts 27 and 29 CRR) shall be included. Instruments subscribed by public authorities in emergency situations shall be included if Art 31 CRR conditions are met.",
+    "conditions_or_notes": "Excludes share premium (reported separately). Subject to UK PRA Near-final policy effective 1 Jan 2026.",
+    "uncertainty_flag": {
+      "level": "low",
+      "reason": "Source text indicates 'Near-final part 2' status effective 1 Jan 2026."
+    }
+  },
+  {
+    "rule_id": "CET1_ELIG_002",
+    "concept": "Share Premium Accounts (CET1)",
+    "rule_type": "eligibility",
+    "capital_tier": "CET1",
+    "corep_row": "r010",
+    "legal_reference": {
+      "regulation": "CRR",
+      "article": "Article 26",
+      "paragraph": "1(b)"
+    },
+    "corep_instruction_reference": {
+      "template": "C 01.00",
+      "instruction_row": "Row 0060"
+    },
+    "calculation_impact": "addition",
+    "rule_text": "Share premium has the same meaning as under the applicable accounting standard. The amount reported shall be the part related to the Fully paid up capital instruments.",
+    "conditions_or_notes": null,
+    "uncertainty_flag": {
+      "level": "none"
+    }
+  },
+  {
+    "rule_id": "CET1_DED_001",
+    "concept": "Deduction of Own CET1 Instruments",
+    "rule_type": "deduction",
+    "capital_tier": "CET1",
+    "corep_row": "r010",
+    "legal_reference": {
+      "regulation": "CRR",
+      "article": "Article 36",
+      "paragraph": "1(f)"
+    },
+    "corep_instruction_reference": {
+      "template": "C 01.00",
+      "instruction_row": "Row 0070"
+    },
+    "calculation_impact": "deduction",
+    "rule_text": "Own CET1 held by the reporting institution or group at the reporting date, including share premium related to own shares, subject to exceptions in Article 42 CRR.",
+    "conditions_or_notes": "Excludes 'Capital instruments not eligible'. Actual or contingent obligations to purchase own CET1 are reported in a separate sub-row (0092) but aggregate into this deduction logic.",
+    "uncertainty_flag": {
+      "level": "none"
+    }
+  },
+  {
+    "rule_id": "CET1_DED_002",
+    "concept": "Actual or Contingent Obligations to Purchase Own CET1",
+    "rule_type": "deduction",
+    "capital_tier": "CET1",
+    "corep_row": "r010",
+    "legal_reference": {
+      "regulation": "CRR",
+      "article": "Article 36",
+      "paragraph": "1(f)"
+    },
+    "corep_instruction_reference": {
+      "template": "C 01.00",
+      "instruction_row": "Row 0092"
+    },
+    "calculation_impact": "deduction",
+    "rule_text": "Own Common Equity Tier 1 instruments that an institution is under an actual or contingent obligation to purchase by virtue of an existing contractual obligation shall be deducted.",
+    "conditions_or_notes": "Specific subset of Own CET1 deduction.",
+    "uncertainty_flag": {
+      "level": "none"
+    }
+  },
+  {
+    "rule_id": "CET1_ELIG_003",
+    "concept": "Retained Earnings",
+    "rule_type": "eligibility",
+    "capital_tier": "CET1",
+    "corep_row": "r010",
+    "legal_reference": {
+      "regulation": "CRR",
+      "article": "Article 26",
+      "paragraph": "1(c)"
+    },
+    "corep_instruction_reference": {
+      "template": "C 01.00",
+      "instruction_row": "Row 0130"
+    },
+    "calculation_impact": "addition",
+    "rule_text": "Retained earnings include previous year retained earnings plus eligible interim or year-end profits.",
+    "conditions_or_notes": "Losses must be deducted (Article 36(1)(a)). Interim profits require competent authority consent (Article 26(2)).",
+    "uncertainty_flag": {
+      "level": "medium",
+      "reason": "Interim profit inclusion is conditional on supervisory consent and deduction of foreseeable charges/dividends."
+    }
+  },
+  {
+    "rule_id": "CET1_ELIG_004",
+    "concept": "Accumulated Other Comprehensive Income",
+    "rule_type": "eligibility",
+    "capital_tier": "CET1",
+    "corep_row": "r010",
+    "legal_reference": {
+      "regulation": "CRR",
+      "article": "Article 26",
+      "paragraph": "1(d)"
+    },
+    "corep_instruction_reference": {
+      "template": "C 01.00",
+      "instruction_row": "Row 0180"
+    },
+    "calculation_impact": "addition",
+    "rule_text": "The amount shall be reported net of any tax charge foreseeable at the moment of the calculation, and prior to the application of prudential filters.",
+    "conditions_or_notes": "Subject to PRA Rulebook Own Funds Chapter 4 calculations.",
+    "uncertainty_flag": {
+      "level": "none"
+    }
+  },
+  {
+    "rule_id": "CET1_ADJ_001",
+    "concept": "Prudential Filter: Cash Flow Hedge Reserve",
+    "rule_type": "adjustment",
+    "capital_tier": "CET1",
+    "corep_row": "r010",
+    "legal_reference": {
+      "regulation": "CRR",
+      "article": "Article 33",
+      "paragraph": "1(a)"
+    },
+    "corep_instruction_reference": {
+      "template": "C 01.00",
+      "instruction_row": "Row 0270"
+    },
+    "calculation_impact": "neutral_adjustment",
+    "rule_text": "Report amount to neutralise accounting impact. Positive if cash flow hedges result in an accounting loss (reducing equity); negative if they result in a gain.",
+    "conditions_or_notes": "Sign is contrary to accounting statements. Net of foreseeable tax charges.",
+    "uncertainty_flag": {
+      "level": "none"
+    }
+  },
+  {
+    "rule_id": "CET1_ADJ_002",
+    "concept": "Prudent Valuation Adjustments (AVA)",
+    "rule_type": "adjustment",
+    "capital_tier": "CET1",
+    "corep_row": "r010",
+    "legal_reference": {
+      "regulation": "CRR",
+      "article": "Article 105",
+      "paragraph": null
+    },
+    "corep_instruction_reference": {
+      "template": "C 01.00",
+      "instruction_row": "Row 0290"
+    },
+    "calculation_impact": "deduction",
+    "rule_text": "Adjustments to the fair value of exposures included in the trading book or non-trading book due to stricter standards for prudent valuation.",
+    "conditions_or_notes": null,
+    "uncertainty_flag": {
+      "level": "none"
+    }
+  },
+  {
+    "rule_id": "CET1_DED_003",
+    "concept": "Deduction of Goodwill",
+    "rule_type": "deduction",
+    "capital_tier": "CET1",
+    "corep_row": "r010",
+    "legal_reference": {
+      "regulation": "CRR",
+      "article": "Article 36",
+      "paragraph": "1(b)"
+    },
+    "corep_instruction_reference": {
+      "template": "C 01.00",
+      "instruction_row": "Row 0300"
+    },
+    "calculation_impact": "deduction",
+    "rule_text": "Goodwill as defined under applicable accounting standards, including goodwill included in the valuation of significant investments.",
+    "conditions_or_notes": "Deferred tax liabilities associated with goodwill may be netted (Article 37(a)).",
+    "uncertainty_flag": {
+      "level": "none"
+    }
+  },
+  {
+    "rule_id": "CET1_DED_004",
+    "concept": "Deduction of Other Intangible Assets",
+    "rule_type": "deduction",
+    "capital_tier": "CET1",
+    "corep_row": "r010",
+    "legal_reference": {
+      "regulation": "CRR",
+      "article": "Article 36",
+      "paragraph": "1(b)"
+    },
+    "corep_instruction_reference": {
+      "template": "C 01.00",
+      "instruction_row": "Row 0340"
+    },
+    "calculation_impact": "deduction",
+    "rule_text": "Intangible assets under the applicable accounting standard, minus goodwill.",
+    "conditions_or_notes": "Deferred tax liabilities associated with other intangible assets may be netted (Article 37(a)).",
+    "uncertainty_flag": {
+      "level": "none"
+    }
+  },
+  {
+    "rule_id": "CET1_DED_005",
+    "concept": "Deduction of DTAs (Future Profitability, No Temporary Differences)",
+    "rule_type": "deduction",
+    "capital_tier": "CET1",
+    "corep_row": "r010",
+    "legal_reference": {
+      "regulation": "CRR",
+      "article": "Article 36",
+      "paragraph": "1(c)"
+    },
+    "corep_instruction_reference": {
+      "template": "C 01.00",
+      "instruction_row": "Row 0370"
+    },
+    "calculation_impact": "deduction",
+    "rule_text": "Deferred tax assets that rely on future profitability and do not arise from temporary differences, net of associated tax liabilities.",
+    "conditions_or_notes": null,
+    "uncertainty_flag": {
+      "level": "none"
+    }
+  },
+  {
+    "rule_id": "CET1_DED_006",
+    "concept": "IRB Shortfall",
+    "rule_type": "deduction",
+    "capital_tier": "CET1",
+    "corep_row": "r010",
+    "legal_reference": {
+      "regulation": "CRR",
+      "article": "Article 36",
+      "paragraph": "1(d)"
+    },
+    "corep_instruction_reference": {
+      "template": "C 01.00",
+      "instruction_row": "Row 0380"
+    },
+    "calculation_impact": "deduction",
+    "rule_text": "Shortfall of credit risk adjustments to expected losses for IRB institutions.",
+    "conditions_or_notes": "Amount shall not be reduced by a rise in deferred tax assets (Article 40).",
+    "uncertainty_flag": {
+      "level": "none"
+    }
+  },
+  {
+    "rule_id": "CET1_CROSS_001",
+    "concept": "Transfer of Excess AT1 Deductions to CET1",
+    "rule_type": "cross_tier_transfer",
+    "capital_tier": "CET1",
+    "corep_row": "r010",
+    "legal_reference": {
+      "regulation": "CRR",
+      "article": "Article 36",
+      "paragraph": "1(j)"
+    },
+    "corep_instruction_reference": {
+      "template": "C 01.00",
+      "instruction_row": "Row 0440"
+    },
+    "calculation_impact": "cross_tier_transfer_in",
+    "rule_text": "Excess of deduction from AT1 items over AT1 Capital. The amount is directly taken from CA1 item 'Excess of deduction from AT1 items over AT1 Capital'.",
+    "conditions_or_notes": "Source: AT1. Direction: AT1 -> CET1 (Deduction Transfer).",
+    "uncertainty_flag": {
+      "level": "none"
+    }
+  },
+  {
+    "rule_id": "CET1_DED_007",
+    "concept": "Deduction of Qualifying Holdings (Alternative to 1250% RW)",
+    "rule_type": "deduction",
+    "capital_tier": "CET1",
+    "corep_row": "r010",
+    "legal_reference": {
+      "regulation": "CRR",
+      "article": "Article 36",
+      "paragraph": "1(k)(i)"
+    },
+    "corep_instruction_reference": {
+      "template": "C 01.00",
+      "instruction_row": "Row 0450"
+    },
+    "calculation_impact": "deduction",
+    "rule_text": "Qualifying holdings outside the financial sector which can alternatively be subject to a 1250% risk weight.",
+    "conditions_or_notes": "Alternative treatment: Risk weight of 1250% (Articles 89-91).",
+    "uncertainty_flag": {
+      "level": "low",
+      "reason": "Choice between deduction and risk weighting available."
+    }
+  },
+  {
+    "rule_id": "AT1_ELIG_001",
+    "concept": "Fully Paid Up AT1 Instruments",
+    "rule_type": "eligibility",
+    "capital_tier": "AT1",
+    "corep_row": "r020",
+    "legal_reference": {
+      "regulation": "CRR",
+      "article": "Article 51",
+      "paragraph": "a"
+    },
+    "corep_instruction_reference": {
+      "template": "C 01.00",
+      "instruction_row": "Row 0551"
+    },
+    "calculation_impact": "addition",
+    "rule_text": "Fully paid up, directly issued capital instruments eligible as AT1.",
+    "conditions_or_notes": "Excludes share premium. Excludes instruments not eligible (memorandum item).",
+    "uncertainty_flag": {
+      "level": "none"
+    }
+  },
+  {
+    "rule_id": "AT1_DED_001",
+    "concept": "Deduction of Own AT1 Instruments",
+    "rule_type": "deduction",
+    "capital_tier": "AT1",
+    "corep_row": "r020",
+    "legal_reference": {
+      "regulation": "CRR",
+      "article": "Article 56",
+      "paragraph": "a"
+    },
+    "corep_instruction_reference": {
+      "template": "C 01.00",
+      "instruction_row": "Row 0580"
+    },
+    "calculation_impact": "deduction",
+    "rule_text": "Own AT1 instruments held by the reporting institution or group, including share premium, and actual/contingent obligations to purchase own AT1.",
+    "conditions_or_notes": "Subject to exceptions in Article 57.",
+    "uncertainty_flag": {
+      "level": "none"
+    }
+  },
+  {
+    "rule_id": "AT1_CROSS_001",
+    "concept": "Transfer of Excess T2 Deductions to AT1",
+    "rule_type": "cross_tier_transfer",
+    "capital_tier": "AT1",
+    "corep_row": "r020",
+    "legal_reference": {
+      "regulation": "CRR",
+      "article": "Article 56",
+      "paragraph": "e"
+    },
+    "corep_instruction_reference": {
+      "template": "C 01.00",
+      "instruction_row": "Row 0720"
+    },
+    "calculation_impact": "cross_tier_transfer_in",
+    "rule_text": "Excess of deduction from T2 items over T2 Capital. The amount is directly taken from CA1 item 'Excess of deduction from T2 items over T2 Capital (deducted in AT1)'.",
+    "conditions_or_notes": "Source: Tier 2. Direction: T2 -> AT1 (Deduction Transfer).",
+    "uncertainty_flag": {
+      "level": "none"
+    }
+  },
+  {
+    "rule_id": "AT1_CROSS_002",
+    "concept": "Transfer of Excess AT1 Deductions to CET1 (Adjustment)",
+    "rule_type": "cross_tier_transfer",
+    "capital_tier": "AT1",
+    "corep_row": "r020",
+    "legal_reference": {
+      "regulation": "CRR",
+      "article": "Article 36",
+      "paragraph": "1(j)"
+    },
+    "corep_instruction_reference": {
+      "template": "C 01.00",
+      "instruction_row": "Row 0740"
+    },
+    "calculation_impact": "cross_tier_transfer_out",
+    "rule_text": "Excess of deduction from AT1 items over AT1 Capital. If AT1 deductions exceed AT1 capital, AT1 is set to zero and the excess is deducted from CET1.",
+    "conditions_or_notes": "Mechanically ensures AT1 floor is zero. The numerical value here balances the AT1 sub-total to zero. Counterpart to Row 0440.",
+    "uncertainty_flag": {
+      "level": "none"
+    }
+  },
+  {
+    "rule_id": "T2_ELIG_001",
+    "concept": "Fully Paid Up Tier 2 Instruments",
+    "rule_type": "eligibility",
+    "capital_tier": "T2",
+    "corep_row": "r030",
+    "legal_reference": {
+      "regulation": "CRR",
+      "article": "Article 62",
+      "paragraph": "a"
+    },
+    "corep_instruction_reference": {
+      "template": "C 01.00",
+      "instruction_row": "Row 0771"
+    },
+    "calculation_impact": "addition",
+    "rule_text": "Fully paid up, directly issued capital instruments eligible as T2. May consist of equity or liabilities, including subordinated loans.",
+    "conditions_or_notes": "Excludes share premium. Excludes instruments not eligible (memorandum item).",
+    "uncertainty_flag": {
+      "level": "none"
+    }
+  },
+  {
+    "rule_id": "T2_DED_001",
+    "concept": "Deduction of Own Tier 2 Instruments",
+    "rule_type": "deduction",
+    "capital_tier": "T2",
+    "corep_row": "r030",
+    "legal_reference": {
+      "regulation": "CRR",
+      "article": "Article 66",
+      "paragraph": "a"
+    },
+    "corep_instruction_reference": {
+      "template": "C 01.00",
+      "instruction_row": "Row 0800"
+    },
+    "calculation_impact": "deduction",
+    "rule_text": "Own T2 instruments held by the reporting institution or group, including share premium, and actual/contingent obligations to purchase own T2.",
+    "conditions_or_notes": "Subject to exceptions in Article 67.",
+    "uncertainty_flag": {
+      "level": "none"
+    }
+  },
+  {
+    "rule_id": "T2_CROSS_001",
+    "concept": "Transfer of Excess T2 Deductions to AT1 (Adjustment)",
+    "rule_type": "cross_tier_transfer",
+    "capital_tier": "T2",
+    "corep_row": "r030",
+    "legal_reference": {
+      "regulation": "CRR",
+      "article": "Article 56",
+      "paragraph": "e"
+    },
+    "corep_instruction_reference": {
+      "template": "C 01.00",
+      "instruction_row": "Row 0970"
+    },
+    "calculation_impact": "cross_tier_transfer_out",
+    "rule_text": "Excess of deduction from T2 items over T2 Capital. If T2 deductions exceed T2 capital, T2 is set to zero and the excess is deducted from AT1.",
+    "conditions_or_notes": "Mechanically ensures T2 floor is zero. The numerical value here balances the T2 sub-total to zero. Counterpart to Row 0720.",
+    "uncertainty_flag": {
+      "level": "none"
+    }
+  }
+]
